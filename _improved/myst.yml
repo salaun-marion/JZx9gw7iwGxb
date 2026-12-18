@@ -1,0 +1,54 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+
+version: 1
+extends:
+  - meta-jdh.yml
+project:
+  id: 7bd08f68-a05b-496a-8bd1-67e464f4858b
+  open_access: true
+  plugins:
+    - plugins/fix-link-escapes.mjs
+    - plugins/hermeneutics.mjs
+    - plugins/hide-figure-code.mjs
+    - plugins/jdh-dialogue.mjs
+    - plugins/jdh-figures.mjs
+    - plugins/jdh-lists.mjs
+    - plugins/jdh-table.mjs
+    - plugins/narrative-code.mjs
+    - plugins/zenodo-doi-links.mjs
+  toc:
+    - file: article.md
+  numbering:
+    sound:
+      enabled: true
+      template: Sound %s
+    video:
+      enabled: true
+      template: Video %s
+  bibliography:
+    - references.bib
+  title: "Mapping the Latent Past: Assessing Large Language Models as Digital Tools through Source Criticism"
+  keywords:
+    - Large language models
+    - Artificial intelligence
+    - Generative AI
+    - Benchmarking
+    - Optical character recognition
+    - Oral history
+    - Prompt engineering
+  authors:
+    - name: Daniel Hutchinson
+      orcid: https://orcid.org/0000-0003-2759-5318
+      affiliations:
+        - institution: Belmont Abbey College
+          ror: https://ror.org/00aj75s74
+  github: https://github.com/salaun-marion/JZx9gw7iwGxb
+  doi: 10.1515/jdh-2023-0018
+  social:
+    url: https://journalofdigitalhistory.org/en/article/JZx9gw7iwGxb
+  date: 2025-10-30
+  license: CC-BY-NC-ND-4.0
+  venue:
+    title: Digital tools
+site:
+  template: book-theme
