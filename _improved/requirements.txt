@@ -1,0 +1,5 @@
+openai==1.106.1
+jiwer==4.0.0
+requests==2.32.3
+rich==14.1.0
+huggingface-hub==0.34.4
